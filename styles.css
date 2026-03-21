@@ -511,6 +511,20 @@ img {
   padding: 1rem;
 }
 
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 600;
+  color: var(--blue-900);
+}
+
+.social-link img {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+}
+
 .quote-form {
   background: var(--white);
   border-radius: var(--radius);
@@ -594,6 +608,14 @@ img {
     display: none;
   }
 
+  .nav {
+    justify-content: space-between;
+  }
+
+  .menu-toggle {
+    margin-left: auto;
+  }
+
   .menu-toggle {
     display: flex;
   }
@@ -627,6 +649,25 @@ img {
   display: none;
   gap: 1rem;
   z-index: 200;
+}
+
+.mobile-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(31, 119, 201, 0.12);
+  color: var(--blue-900);
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mobile-nav .mobile-close + a {
+  margin-top: 2rem;
 }
 
 .mobile-nav a {

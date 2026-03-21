@@ -343,26 +343,29 @@
               </div>
               <div>
                 <h4>Instagram</h4>
-                <p>@avw cleaning</p>
+                <a class="social-link" href="https://www.instagram.com/avwcleaning/" target="_blank" rel="noreferrer">
+                  <img src="assets/instagram.png" alt="Instagram" />
+                  <span>@avwcleaning</span>
+                </a>
               </div>
             </div>
           </div>
-          <form class="quote-form">
+          <form class="quote-form" action="https://formspree.io/f/mkoqeqed" method="post">
             <label>
               Full name
-              <input type="text" placeholder="Your name" />
+              <input type="text" name="name" placeholder="Your name" required />
             </label>
             <label>
               Email address
-              <input type="email" placeholder="you@email.com" />
+              <input type="email" name="email" placeholder="you@email.com" required />
             </label>
             <label>
               Phone number
-              <input type="tel" placeholder="07xxx xxx xxx" />
+              <input type="tel" name="phone" placeholder="07xxx xxx xxx" />
             </label>
             <label>
               Type of service
-              <select>
+              <select name="service">
                 <option>Regular Domestic Cleaning</option>
                 <option>Deep Cleaning</option>
                 <option>End of Tenancy</option>
@@ -373,7 +376,7 @@
             </label>
             <label>
               Property details
-              <textarea rows="4" placeholder="Bedrooms, bathrooms, special requests..."></textarea>
+              <textarea name="details" rows="4" placeholder="Bedrooms, bathrooms, special requests..." required></textarea>
             </label>
             <button class="btn" type="submit">Send request</button>
           </form>
