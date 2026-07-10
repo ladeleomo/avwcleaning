@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AVW Cleaning | Login</title>
+    <meta name="description" content="Login to the AVW Cleaning customer, cleaner, and manager portal." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="login-page">
+    <div id="splash" class="clc-splash" aria-hidden="true">
+      <div class="clc-mark">
+        <img src="assets/clc-software-logo.png" alt="" class="clc-logo clc-logo-core" />
+        <img src="assets/clc-software-logo.png" alt="" class="clc-logo clc-logo-ring" />
+      </div>
+    </div>
+
+    <main id="login-screen" class="login-screen">
+      <a class="back-home" href="index.html">Back to AVW Cleaning</a>
+      <section class="login-panel" aria-labelledby="login-title">
+        <h1 id="login-title">Login</h1>
+        <p>Use your AVW Cleaning account details to continue.</p>
+        <form id="login-form" class="login-form">
+          <label>
+            Email address
+            <input id="login-email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Password
+            <input id="login-password" type="password" autocomplete="current-password" required />
+          </label>
+          <button class="plain-action" type="submit">Login</button>
+        </form>
+        <div class="login-links" aria-label="Account options">
+          <button class="link-button" type="button" data-action="show-register">Create an account</button>
+          <button class="link-button" type="button" data-action="show-forgot-password">Forgot your password?</button>
+        </div>
+        <div class="demo-logins" aria-label="Demo accounts">
+          <strong>Demo accounts</strong>
+          <span>customer@avwcleaning.co.uk / customer123</span>
+          <span>cleaner@avwcleaning.co.uk / cleaner123</span>
+          <span>manager@avwcleaning.co.uk / manager123</span>
+          <span>admin@avwcleaning.co.uk / admin123</span>
+        </div>
+      </section>
+    </main>
+
+    <div id="login-error" class="error-dialog" role="dialog" aria-modal="true" aria-labelledby="error-title" hidden>
+      <div class="error-box">
+        <button class="error-close" type="button" aria-label="Close error">×</button>
+        <h2 id="error-title">Login failed</h2>
+        <p>The email and password pairing is incorrect. Please check the details and try again.</p>
+        <button class="plain-action error-ok" type="button">Okay</button>
+      </div>
+    </div>
+
+    <main id="app-shell" class="app-shell" hidden>
+      <header class="portal-header">
+        <div class="container portal-nav">
+          <button class="brand portal-brand-button" type="button" data-action="dashboard">
+            <img src="assets/logo.jpeg" alt="AVW Cleaning logo" class="brand-logo" />
+            <div>
+              <span class="brand-title">AVW Cleaning</span>
+              <span id="role-label" class="brand-tag">Portal</span>
+            </div>
+          </button>
+          <div class="portal-actions">
+            <button id="home-button" class="btn ghost" type="button">Dashboard</button>
+            <button id="logout-button" class="btn" type="button">Logout</button>
+          </div>
+        </div>
+      </header>
+      <section class="portal-hero">
+        <div class="container">
+          <p id="welcome-kicker" class="pill">Welcome back</p>
+          <h1 id="portal-title">Dashboard</h1>
+        </div>
+      </section>
+      <section class="section portal-section">
+        <div id="portal-root" class="container"></div>
+      </section>
+    </main>
+
+    <div id="reassign-dialog" class="error-dialog" role="dialog" aria-modal="true" aria-labelledby="reassign-title" hidden>
+      <div class="error-box reassign-box">
+        <h2 id="reassign-title">Reassign clean</h2>
+        <div id="reassign-content"></div>
+      </div>
+    </div>
+
+    <script src="portal.js"></script>
+  </body>
+</html>
